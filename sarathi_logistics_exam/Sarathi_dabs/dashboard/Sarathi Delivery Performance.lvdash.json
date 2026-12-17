@@ -1,0 +1,876 @@
+{
+  "datasets": [
+    {
+      "name": "9d4ed586",
+      "displayName": "delivery_performance_measures",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.delivery_performance_measures",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "64f611c1",
+      "displayName": "dim_customers",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.dim_customers",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "f9881cb3",
+      "displayName": "dim_dates",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.dim_dates",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "7b213940",
+      "displayName": "dim_drivers",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.dim_drivers",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "773720e6",
+      "displayName": "dim_vehicles",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.dim_vehicles",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "a42149a1",
+      "displayName": "dim_hubs",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.dim_hubs",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ae84c355",
+      "displayName": "fact_shipments",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.fact_shipments",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "d1f76d6f",
+      "displayName": "fact_tracking_events",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.fact_tracking_events",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "c796803e",
+      "displayName": "invoice_reconciliation",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.invoice_reconciliation",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "2dae8b2d",
+      "displayName": "shipment_events_driver_versions",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.shipment_events_driver_versions",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "c0879899",
+      "displayName": "delivery_performance_measures_sql",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.delivery_performance_measures_sql",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "203e3473",
+      "displayName": "rate_card_overlaps",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.rate_card_overlaps",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "4946496a",
+      "displayName": "total_freight",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.total_freight",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "c0da2c9d",
+      "displayName": "reconciliation_summary",
+      "config": {
+        "version": "1.1",
+        "source": "sarathi_exam.gold.reconciliation_summary",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hub_dwell_analysis",
+      "displayName": "Hub Dwell Analysis",
+      "config": {
+        "version": "1.1",
+        "source": "WITH arrivals AS (\n  SELECT shipment_id, hub_code, event_ts_ist AS arrival_ts\n  FROM sarathi_exam.gold.fact_tracking_events\n  WHERE event_type = 'ARRIVED_HUB'\n), paired AS (\n  SELECT\n    a.shipment_id,\n    a.hub_code,\n    a.arrival_ts,\n    MIN(d.event_ts_ist) AS departure_ts\n  FROM arrivals a\n  JOIN sarathi_exam.gold.fact_tracking_events d\n    ON d.shipment_id = a.shipment_id\n    AND d.hub_code = a.hub_code\n    AND d.event_type = 'DEPARTED_HUB'\n    AND d.event_ts_ist > a.arrival_ts\n  GROUP BY a.shipment_id, a.hub_code, a.arrival_ts\n), dwell AS (\n  SELECT\n    shipment_id,\n    hub_code,\n    (unix_timestamp(departure_ts) - unix_timestamp(arrival_ts)) / 3600.0 AS dwell_hours\n  FROM paired\n  WHERE departure_ts > arrival_ts\n)\nSELECT\n  d.*,\n  fs.service_level,\n  oh.region AS origin_region,\n  h.hub_name\nFROM dwell d\nJOIN sarathi_exam.gold.fact_shipments fs\n  ON d.shipment_id = fs.shipment_id\nJOIN sarathi_exam.gold.dim_hubs oh\n  ON fs.origin_hub = oh.hub_code\nJOIN sarathi_exam.gold.dim_hubs h\n  ON d.hub_code = h.hub_code\n",
+        "dimensions": [
+          {
+            "name": "hub_code",
+            "expr": "hub_code"
+          },
+          {
+            "name": "hub_name",
+            "expr": "hub_name"
+          },
+          {
+            "name": "service_level",
+            "expr": "service_level"
+          },
+          {
+            "name": "origin_region",
+            "expr": "origin_region"
+          }
+        ],
+        "measures": [
+          {
+            "name": "dwell_intervals",
+            "expr": "COUNT(*)"
+          },
+          {
+            "name": "median_dwell_hours",
+            "expr": "percentile_cont(0.5) WITHIN GROUP (ORDER BY dwell_hours)"
+          },
+          {
+            "name": "p90_dwell_hours",
+            "expr": "percentile_cont(0.9) WITHIN GROUP (ORDER BY dwell_hours)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "delivery_performance_analysis",
+      "displayName": "Delivery Performance Analysis",
+      "config": {
+        "version": "1.1",
+        "source": "WITH delivered AS (\n  SELECT\n    fs.shipment_id,\n    fs.service_level,\n    fs.booking_date,\n    oh.region AS origin_region,\n    dh.region AS destination_region,\n    st.delivery_time,\n    fs.promised_by,\n    CASE WHEN st.delivery_time <= fs.promised_by THEN 1.0 ELSE 0.0 END AS on_time_flag\n  FROM sarathi_exam.silver.shipment_status st\n  JOIN sarathi_exam.gold.fact_shipments fs\n    ON st.shipment_id = fs.shipment_id\n  JOIN sarathi_exam.gold.dim_hubs oh\n    ON fs.origin_hub = oh.hub_code\n  JOIN sarathi_exam.gold.dim_hubs dh\n    ON fs.dest_hub = dh.hub_code\n  WHERE st.current_status = 'DELIVERED'\n    AND st.delivery_time IS NOT NULL\n)\nSELECT *\nFROM delivered\n",
+        "dimensions": [
+          {
+            "name": "service_level",
+            "expr": "service_level"
+          },
+          {
+            "name": "origin_region",
+            "expr": "origin_region"
+          },
+          {
+            "name": "destination_region",
+            "expr": "destination_region"
+          },
+          {
+            "name": "booking_week",
+            "expr": "DATE_TRUNC('WEEK', booking_date)"
+          }
+        ],
+        "measures": [
+          {
+            "name": "delivered_shipments",
+            "expr": "COUNT(DISTINCT shipment_id)"
+          },
+          {
+            "name": "on_time_shipments",
+            "expr": "COUNT(DISTINCT CASE WHEN on_time_flag = 1.0 THEN shipment_id END)"
+          },
+          {
+            "name": "on_time_delivery_rate",
+            "expr": "COUNT(DISTINCT CASE WHEN on_time_flag = 1.0 THEN shipment_id END) / NULLIF(COUNT(DISTINCT shipment_id), 0)"
+          },
+          {
+            "name": "late_delivery_rate",
+            "expr": "1.0 - (COUNT(DISTINCT CASE WHEN on_time_flag = 1.0 THEN shipment_id END) / NULLIF(COUNT(DISTINCT shipment_id), 0))"
+          },
+          {
+            "name": "late_delivery_rate_rank",
+            "expr": "DENSE_RANK() OVER (ORDER BY 1.0 - (COUNT(DISTINCT CASE WHEN on_time_flag = 1.0 THEN shipment_id END) / NULLIF(COUNT(DISTINCT shipment_id), 0)) DESC)"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "name": "78bbdbaa",
+      "displayName": "Delivery Performance",
+      "layout": [
+        {
+          "widget": {
+            "name": "weekly_on_time_trend",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "delivery_performance_analysis",
+                  "fields": [
+                    {
+                      "name": "booking_week",
+                      "expression": "`booking_week`"
+                    },
+                    {
+                      "name": "measure(on_time_delivery_rate)",
+                      "expression": "MEASURE(`on_time_delivery_rate`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Weekly On-Time Delivery Trend"
+              },
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "booking_week",
+                  "displayName": "booking_week",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(on_time_delivery_rate)",
+                  "displayName": "on_time_delivery_rate",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "on_time_by_service_origin",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "delivery_performance_analysis",
+                  "fields": [
+                    {
+                      "name": "service_level",
+                      "expression": "`service_level`"
+                    },
+                    {
+                      "name": "origin_region",
+                      "expression": "`origin_region`"
+                    },
+                    {
+                      "name": "measure(delivered_shipments)",
+                      "expression": "MEASURE(`delivered_shipments`)"
+                    },
+                    {
+                      "name": "measure(on_time_shipments)",
+                      "expression": "MEASURE(`on_time_shipments`)"
+                    },
+                    {
+                      "name": "measure(on_time_delivery_rate)",
+                      "expression": "MEASURE(`on_time_delivery_rate`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "On-Time by Service Level and Origin Region"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "service_level"
+                  },
+                  {
+                    "fieldName": "origin_region"
+                  },
+                  {
+                    "fieldName": "measure(delivered_shipments)"
+                  },
+                  {
+                    "fieldName": "measure(on_time_shipments)"
+                  },
+                  {
+                    "fieldName": "measure(on_time_delivery_rate)"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 6,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "late_delivery_by_region_pair",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "delivery_performance_analysis",
+                  "fields": [
+                    {
+                      "name": "origin_region",
+                      "expression": "`origin_region`"
+                    },
+                    {
+                      "name": "destination_region",
+                      "expression": "`destination_region`"
+                    },
+                    {
+                      "name": "measure(late_delivery_rate)",
+                      "expression": "MEASURE(`late_delivery_rate`)"
+                    },
+                    {
+                      "name": "measure(late_delivery_rate_rank)",
+                      "expression": "MEASURE(`late_delivery_rate_rank`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Late-Delivery Rate by Region Pair"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "origin_region"
+                  },
+                  {
+                    "fieldName": "destination_region"
+                  },
+                  {
+                    "fieldName": "measure(late_delivery_rate)"
+                  },
+                  {
+                    "fieldName": "measure(late_delivery_rate_rank)"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 6,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "hub_dwell_time",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "hub_dwell_analysis",
+                  "fields": [
+                    {
+                      "name": "hub_code",
+                      "expression": "`hub_code`"
+                    },
+                    {
+                      "name": "hub_name",
+                      "expression": "`hub_name`"
+                    },
+                    {
+                      "name": "measure(dwell_intervals)",
+                      "expression": "MEASURE(`dwell_intervals`)"
+                    },
+                    {
+                      "name": "measure(median_dwell_hours)",
+                      "expression": "MEASURE(`median_dwell_hours`)"
+                    },
+                    {
+                      "name": "measure(p90_dwell_hours)",
+                      "expression": "MEASURE(`p90_dwell_hours`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Hub Dwell Time (Hours)"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "hub_code"
+                  },
+                  {
+                    "fieldName": "hub_name"
+                  },
+                  {
+                    "fieldName": "measure(dwell_intervals)"
+                  },
+                  {
+                    "fieldName": "measure(median_dwell_hours)"
+                  },
+                  {
+                    "fieldName": "measure(p90_dwell_hours)"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 13,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "billing_reconciliation_by_category",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c0da2c9d",
+                  "fields": [
+                    {
+                      "name": "reconciliation_category",
+                      "expression": "`reconciliation_category`"
+                    },
+                    {
+                      "name": "cases",
+                      "expression": "`cases`"
+                    },
+                    {
+                      "name": "amount_involved_inr",
+                      "expression": "`amount_involved_inr`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Billing Reconciliation by Category"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "reconciliation_category"
+                  },
+                  {
+                    "fieldName": "cases"
+                  },
+                  {
+                    "fieldName": "amount_involved_inr"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 13,
+            "width": 6,
+            "height": 7
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "global_filters",
+      "displayName": "Global Filters",
+      "layout": [
+        {
+          "widget": {
+            "name": "service_level_filter",
+            "queries": [
+              {
+                "name": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcfeb1f77a6eafa2075c43683_service_level",
+                "query": {
+                  "datasetName": "delivery_performance_analysis",
+                  "fields": [
+                    {
+                      "name": "service_level",
+                      "expression": "`service_level`"
+                    },
+                    {
+                      "name": "service_level_associativity",
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              },
+              {
+                "name": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcf781e8b921478b3a733fb90_service_level",
+                "query": {
+                  "datasetName": "hub_dwell_analysis",
+                  "fields": [
+                    {
+                      "name": "service_level",
+                      "expression": "`service_level`"
+                    },
+                    {
+                      "name": "service_level_associativity",
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "frame": {
+                "showTitle": true,
+                "title": "Service Level"
+              },
+              "widgetType": "filter-multi-select",
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "service_level",
+                    "queryName": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcfeb1f77a6eafa2075c43683_service_level"
+                  },
+                  {
+                    "fieldName": "service_level",
+                    "queryName": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcfeb1f77a6eafa2075c43683_service_level"
+                  },
+                  {
+                    "fieldName": "service_level",
+                    "queryName": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcf781e8b921478b3a733fb90_service_level"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 3,
+            "height": 1
+          }
+        },
+        {
+          "widget": {
+            "name": "origin_region_filter",
+            "queries": [
+              {
+                "name": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcfeb1f77a6eafa2075c43683_origin_region",
+                "query": {
+                  "datasetName": "delivery_performance_analysis",
+                  "fields": [
+                    {
+                      "name": "origin_region",
+                      "expression": "`origin_region`"
+                    },
+                    {
+                      "name": "origin_region_associativity",
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              },
+              {
+                "name": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcf781e8b921478b3a733fb90_origin_region",
+                "query": {
+                  "datasetName": "hub_dwell_analysis",
+                  "fields": [
+                    {
+                      "name": "origin_region",
+                      "expression": "`origin_region`"
+                    },
+                    {
+                      "name": "origin_region_associativity",
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "frame": {
+                "showTitle": true,
+                "title": "Origin Region"
+              },
+              "widgetType": "filter-multi-select",
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "origin_region",
+                    "queryName": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcfeb1f77a6eafa2075c43683_origin_region"
+                  },
+                  {
+                    "fieldName": "origin_region",
+                    "queryName": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcfeb1f77a6eafa2075c43683_origin_region"
+                  },
+                  {
+                    "fieldName": "origin_region",
+                    "queryName": "dashboards/01f1fa17f7f51d7a9ee5ae987e96b40f/datasets/01f1fa1bcf781e8b921478b3a733fb90_origin_region"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 0,
+            "width": 3,
+            "height": 1
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_GLOBAL_FILTERS",
+      "layoutVersion": "GRID_V1"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}
