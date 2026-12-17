@@ -1,0 +1,40 @@
+# This is a Declarative Automation Bundle definition for Sarathi_dabs.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+bundle:
+  name: Sarathi_dabs
+  uuid: fa0288fc-0dc1-4b68-bd2f-a75b9f9fb51e
+
+include:
+  - resources/*.yml
+
+artifacts:
+  python_artifact:
+    type: whl
+    build: uv build --wheel
+
+# Variable declarations. These variables are assigned in the dev/prod targets below.
+variables:
+  catalog:
+    description: Unity Catalog name
+    default: sarathi_exam
+  reference_date:
+    description: Business reference date in IST
+    default: "2026-11-30"
+  event_delivery_number:
+    description: Incremental event delivery batch number
+    default: "1"
+
+targets:
+  dev:
+    # The default target uses 'mode: development' to create a development copy.
+    # - Deployed resources get prefixed with '[dev my_user_name]'
+    # - Any job schedules and triggers are paused by default.
+    # See also https://docs.databricks.com/dev-tools/bundles/deployment-modes.html.
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-af5175d7-cbe7.cloud.databricks.com
+    variables:
+      catalog: ${var.catalog}
+      reference_date: ${var.reference_date}
+      event_delivery_number: ${var.event_delivery_number}
